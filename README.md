@@ -1,3 +1,6 @@
+Name: Dhruv Singhal
+Reg #: 26BCE0870
+
 🧱 BrickOwl LEGO Star Wars Tracker
 An automated tracking tool that scrapes catalog listings, prices, and availability for LEGO Star Wars items from BrickOwl and maintains an up-to-date JSON dataset.
 
